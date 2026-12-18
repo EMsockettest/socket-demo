@@ -1,0 +1,7 @@
+{
+  "name": "socket-demo",
+  "version": "1.0.0",
+  "description": "Demo project to test Socket's supply chain protection",
+  "license": "MIT",
+  "dependencies": {}
+}
