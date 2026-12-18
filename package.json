@@ -3,5 +3,10 @@
   "version": "1.0.0",
   "description": "Demo project to test Socket's supply chain protection",
   "license": "MIT",
-  "dependencies": {}
+  "dependencies": {
+    "lodash": "4.17.15",
+    "minimist": "1.2.0",
+    "node-fetch": "2.6.0",
+    "request": "2.88.2"
+  }
 }
